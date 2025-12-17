@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Task 05 - Substring Index</title></head>
+<body>
+  <h2>Find the Index of a Substring</h2>
+  <input id="s" placeholder="Main string" size="50" /><br><br>
+  <input id="sub" placeholder="Substring" size="30" />
+  <button id="btn">Find</button>
+  <p id="out"></p>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      const s = document.getElementById("s").value;
+      const sub = document.getElementById("sub").value;
+      const idx = s.indexOf(sub);
+      document.getElementById("out").textContent =
+        idx >= 0 ? `Found at index: ${idx}` : "Substring not found.";
+    });
+  </script>
+</body>
+</html>
